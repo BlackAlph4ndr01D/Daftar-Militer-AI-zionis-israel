@@ -21,11 +21,11 @@ dan pencaplokan wilayah Tepi Barat, PALESTINA.
 
 
  
-<h3>⚠️ Korban Agresi Militer Israel di Gaza // Data Per 6 Mei 2026</h3>
+<h3>⚠️ Korban Agresi Militer Israel di Gaza // Data Per 22 October 2026</h3>
 
 <ul style="list-style:none; padding-left:0; margin:0;">
-  <li>🕊️ <b>Syahid:</b> 72,619</li>
-  <li>💔 <b>Terluka:</b> 172,484</li>
+  <li>🕊️ <b>Syahid:</b> 74.494</li>
+  <li>💔 <b>Terluka:</b> 175.517</li>
 </ul> 
 
  
@@ -146,34 +146,38 @@ Fokus pada: dokumentasi nama → pengelompokan kategori → arsip referensi publ
 - 🗣️ [PsyOps & Social Operations AI](lists/psyops-ai.md) – AI psikologi & operasi sosial  
 
 ---
-![Terima Kasih Cloners](https://img.shields.io/badge/%F0%9F%8E%89%20Terima%20Kasih%20Cloners-552%20Clones%20|%20327%20Cloners-white?style=for-the-badge&logo=github&logoColor=white&colorA=000000&colorB=000000)
+![Terima Kasih Cloners](https://img.shields.io/badge/%F0%9F%8E%89%20Terima%20Kasih%20Cloners-6.143%20Clones%20|%20327%20Cloners-white?style=for-the-badge&logo=github&logoColor=white&colorA=000000&colorB=000000)
 ![Repo Views](https://img.shields.io/badge/%F0%9F%91%80%20Repo%20Views-2,496-blue?style=for-the-badge&logo=github&logoColor=white&colorA=0000ff&colorB=00ffff)
 
 
 
 
-## 🧭 Fokus Hari Ini >> 9 Mei 2026
+## 🧭 Fokus Hari Ini >> 22 October 2026
 
 <div style="background-color: #f8c2d2; padding: 25px; border-radius: 12px; border: 1px solid #aaa; box-shadow: 2px 2px 8px rgba(0,0,0,0.15); font-size: 16px; line-height: 1.6;">
 ❤️ <strong>Catatanku</strong><br><br>
  STATEMENT  : 
-"Refleksi: Total War — Dari Langit Hingga Perut Bumi
- ***Gak  abis pikir gimana zionajis israel mengeerahkan segala spektrum teknologi  secara sistematis untuk ethnic cleansing bangsa Palestina:***
+"Refleksi: Genocida Gaza — Pencaplokan Wilayah Tepi Barat
+ ***Mereka bilang genosidanya berhenti Oktober 2025. Data bilang sebaliknya: 1.511 syuhada setelah gencatan senjata. Gencatan senjata yang gak menyelamatkan siapa-siapa bukan gencatan senjata, itu cuma jeda buat mereka menghitung ulang:***
 
-- Dari Langit: Mata satelit yang memantau setiap jengkal pergerakan tanpa henti.
+ - Delapan puluh persen dari mereka warga sipil. Dua puluh dua ribu anak-anak. Kalau kamu masih nyari "dua pihak berperang", kamu nyarinya di tempat yang salah
 
-- Di Permukaan: Algoritma AI (Gospel/Lavender) yang mengubah kemanusiaan menjadi sekadar baris data target.
+-  Aku gak punya senjata, gak punya pangkat, gak punya media. Yang aku punya cuma arsip. Ternyata arsip yang jujur itu bikin sistem yang paling canggih di dunia harus ngaku-ngaku.
 
+- Mereka pakai AI buat memilih siapa yang mati. Aku pakai AI buat membuktikan siapa yang mereka biarkan mati. Teknologi yang sama, niat yang beda jauh. Di situ aku percaya masa depan masih bisa dimenangkan
+
+-  Kebetulan bukan korelasi: rantai Unit 8200 sampai ke cloud, dari cloud sampai ke target list, dari target list sampai ke angka di atas. Aku cuma nyambungin titik-titiknya. Waktu yang akan nyambungin sisanya.
 - Sampai Perut Bumi: Teknologi sensor dan penghancur yang mengejar hingga ke kedalaman tanah.
 
-Semua lini seolah terkepung, tapi dokumentasi dan kebenaran tidak boleh ikut terkubur.
+ Merekam itu juga perlawanan. Diam dan dokumentasi, itu doa yang paling konkret.
 
+ 
 Update Teknis & Status:
 Selama aku masih hidup, aku akan terus bongkar sistem militer AI zionist Israel. 
-Hanya ALLOH yang bisa menghentikan aku
+Hanya ALLOH yang bisa menghentikan aku,  hari ini angkanya naik lagi. Besok aku masih di sini, nyatet. Itu satu-satunya hal yang bisa mereka gak bisa blokir.
  - Keep  synchoronized, digital resistance.."
 
-— Black. Sabtu, 9  Mei 2026. 
+— Black. Kamis, 22  Oktober 2026. 
 # [STATUS : ACTIVE]     
 </div>
 
@@ -196,7 +200,7 @@ flowchart TD
     B --> H[Efisiensi Energi / Renewable Tech]
     C --> I[Quality of Life Enhancement]
 
-    %% Output
+    %% Output  
     D --> J[Output: Penindasan & Bias Informasi]
     E --> J
     F --> J
@@ -204,3 +208,4 @@ flowchart TD
     G --> K[Output: Kesehatan & Inklusi]
     H --> K
     I --> K
+  
