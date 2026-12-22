@@ -1,6 +1,8 @@
   
 👉 Lihat [**DISCLAIMER**](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Disclaimer) 
 untuk penjelasan etis dan tujuan repo ini.
+
+> Tidak perlu izin, bertanya, star, atau fork. Demi keselamatan kamu, tidak perlu mencantumkan sumbernya—ambil saja.
   
   
 # 🌍 Dokumentasi Publik: Military AI Zionist Israel
