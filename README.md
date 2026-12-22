@@ -1,8 +1,8 @@
-
+  
 👉 Lihat [**DISCLAIMER**](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Disclaimer) 
 untuk penjelasan etis dan tujuan repo ini.
   
-
+  
 # 🌍 Dokumentasi Publik: Military AI Zionist Israel
 
 Daftar  sistem militer AI yang digunakan oleh Zionist Israel sebagai teknologi pendukung genosida di Gaza  
@@ -21,11 +21,11 @@ dan pencaplokan wilayah Tepi Barat, PALESTINA.
 
 
  
-<h3>⚠️ Korban Agresi Militer Israel di Gaza // Data Per 22 October 2026</h3>
+<h3>⚠️ Korban Agresi Militer Israel di Gaza // Data Per 22 December 2026</h3>
 
 <ul style="list-style:none; padding-left:0; margin:0;">
-  <li>🕊️ <b>Syahid:</b> 74.494</li>
-  <li>💔 <b>Terluka:</b> 175.517</li>
+  <li>🕊️ <b>Syahid:</b> 74.856</li>
+  <li>💔 <b>Terluka:</b> 176.709</li>
 </ul> 
 
  
